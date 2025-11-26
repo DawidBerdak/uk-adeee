@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Układ Trzykolumnowy</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        .blok {
+            border: 1px solid black;
+            padding: 20px;
+            margin-bottom: 5px;
+            background-color: #f0f0f0;
+        }
+
+        .blok-naglowkowy {
+            background-color: lightblue;
+        }
+
+        .blok-nawigacyjny {
+            background-color: lightgreen;
+        }
+
+        .blok-glowny-kontener {
+            border: 1px solid black;
+            margin-bottom: 5px;
+            overflow: auto;
+        }
+        
+        .blok-glowny-tytul {
+            padding: 20px 0 0 0; 
+            margin-bottom: 5px;
+            clear: both; 
+        }
+        
+        .kolumna {
+            width: 33.33%; 
+            height: 300px;
+            float: left;
+            box-sizing: border-box; 
+            border-right: 1px solid black;
+            padding: 20px;
+            background-color: lightsalmon;
+        }
+
+        .kolumna:last-child {
+            border-right: none;
+        }
+
+        .blok-stopki {
+            background-color: #ccc;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="blok blok-naglowkowy">
+        Blok nagłówkowy
+    </header>
+
+    <nav class="blok blok-nawigacyjny">
+        Blok nawigacyjny
+    </nav>
+
+    <div class="blok-glowny-kontener">
+        <div class="blok-glowny-tytul">Blok główny</div>
+        
+        <main>
+            <section class="kolumna">
+                Sekcja lewa
+            </section>
+
+            <section class="kolumna">
+                Sekcja środkowa
+            </section>
+
+            <section class="kolumna">
+                Sekcja prawa
+            </section>
+        </main>
+    </div>
+
+    <footer class="blok blok-stopki">
+        Blok stopki
+    </footer>
+
+</body>
+</html>
